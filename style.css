@@ -1,0 +1,56 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f9f9f9;
+}
+
+form {
+  width: 400px;
+}
+
+fieldset {
+  border: 2px solid black;
+  padding: 20px;
+  border-radius: 6px;
+}
+
+.form-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+label {
+  width: 100px;
+  font-weight: bold;
+  color: rgb(19, 54, 227);
+}
+
+input[type="text"],
+input[type="password"] {
+  flex: 1;
+  padding: 6px;
+  border: 1px solid rgb(19, 54, 227);
+  border-radius: 4px;
+}
+
+.submit-row {
+  justify-content: flex-end;
+}
+
+input[type="submit"] {
+  background-color: rgb(19, 54, 227);
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+input[type="submit"]:hover {
+  background-color: #8f7fdd;
+}
